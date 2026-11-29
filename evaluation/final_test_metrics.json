@@ -1,0 +1,43 @@
+{
+    "dataset": "MeDAL V2 development test split",
+    "total_examples_per_model": 590,
+    "metric": "Normalized exact-match accuracy",
+    "models": [
+        {
+            "model": "Base Model",
+            "dataset": "MeDAL V2 development test split",
+            "total_examples": 590,
+            "correct_predictions": 14,
+            "incorrect_predictions": 576,
+            "exact_match_accuracy": 2.3729,
+            "evaluation_time_seconds": 138.53,
+            "device": "mps"
+        },
+        {
+            "model": "LoRA V1",
+            "dataset": "MeDAL V2 development test split",
+            "total_examples": 590,
+            "correct_predictions": 72,
+            "incorrect_predictions": 518,
+            "exact_match_accuracy": 12.2034,
+            "evaluation_time_seconds": 204.65,
+            "device": "mps"
+        },
+        {
+            "model": "LoRA V2",
+            "dataset": "MeDAL V2 development test split",
+            "total_examples": 590,
+            "correct_predictions": 121,
+            "incorrect_predictions": 469,
+            "exact_match_accuracy": 20.5085,
+            "evaluation_time_seconds": 198.31,
+            "device": "mps"
+        }
+    ],
+    "improvement_percentage_points": {
+        "v1_over_base": 9.8305,
+        "v2_over_base": 18.1356,
+        "v2_over_v1": 8.3051
+    },
+    "clinical_validation": "Pending"
+}

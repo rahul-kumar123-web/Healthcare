@@ -1,0 +1,1552 @@
+{
+    "evaluation_type": "synthetic_indian_clinical_evaluation",
+    "base_model": "Qwen2.5-0.5B-Instruct",
+    "device": "mps",
+    "precision": "float32",
+    "total_examples": 111,
+    "total_predictions": 333,
+    "dataset_counts": {
+        "abbreviation": 100,
+        "context": 5,
+        "abstain": 6
+    },
+    "training_overlap_screening": {
+        "v1": {
+            "screening_available": true,
+            "training_keys": 800,
+            "exact_overlap_count": 0
+        },
+        "v2": {
+            "screening_available": true,
+            "training_keys": 4718,
+            "exact_overlap_count": 0
+        }
+    },
+    "models": {
+        "base": {
+            "overall": {
+                "total_examples": 111,
+                "correct_predictions": 12,
+                "incorrect_predictions": 99,
+                "exact_match_accuracy": 10.81,
+                "expected_abstentions": 3,
+                "correct_abstentions": 0,
+                "abstention_recall_percent": 0.0,
+                "false_abstention_percent": 0.0,
+                "average_inference_seconds": 0.1488
+            },
+            "by_dataset": {
+                "abbreviation": {
+                    "total_examples": 100,
+                    "correct_predictions": 11,
+                    "incorrect_predictions": 89,
+                    "exact_match_accuracy": 11.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1451
+                },
+                "context": {
+                    "total_examples": 5,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 4,
+                    "exact_match_accuracy": 20.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2315
+                },
+                "abstain": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 3,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1411
+                }
+            },
+            "by_abbreviation": {
+                "BD": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1042
+                },
+                "BP": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.129
+                },
+                "C/O": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.164
+                },
+                "CAD": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1963
+                },
+                "CBC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1077
+                },
+                "CKD": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1621
+                },
+                "COPD": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1536
+                },
+                "CP": {
+                    "total_examples": 6,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 5,
+                    "exact_match_accuracy": 16.67,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1161
+                },
+                "CVA": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2473
+                },
+                "DLC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1451
+                },
+                "DM": {
+                    "total_examples": 4,
+                    "correct_predictions": 2,
+                    "incorrect_predictions": 2,
+                    "exact_match_accuracy": 50.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1728
+                },
+                "DOE": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.138
+                },
+                "ECG": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1298
+                },
+                "ESR": {
+                    "total_examples": 3,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 2,
+                    "exact_match_accuracy": 33.33,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1677
+                },
+                "F/H": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1254
+                },
+                "GCS": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1282
+                },
+                "H/O": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1862
+                },
+                "HB": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1386
+                },
+                "HR": {
+                    "total_examples": 3,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 2,
+                    "exact_match_accuracy": 33.33,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1168
+                },
+                "HS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1021
+                },
+                "HTN": {
+                    "total_examples": 4,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 25.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1603
+                },
+                "LFT": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.0961
+                },
+                "MI": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1537
+                },
+                "MS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": null,
+                    "average_inference_seconds": 0.1042
+                },
+                "N/V": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.153
+                },
+                "O/E": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1309
+                },
+                "OD": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2562
+                },
+                "PMH": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1386
+                },
+                "PRN": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1245
+                },
+                "PSH": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1255
+                },
+                "QID": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1216
+                },
+                "RFT": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1449
+                },
+                "ROS": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1664
+                },
+                "RR": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1906
+                },
+                "SOB": {
+                    "total_examples": 4,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 4,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1318
+                },
+                "SOS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.123
+                },
+                "SPO2": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1517
+                },
+                "TDS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1209
+                },
+                "TEMP": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1044
+                },
+                "TLC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1165
+                }
+            },
+            "no_detected_training_overlap": {
+                "total_examples": 111,
+                "correct_predictions": 12,
+                "incorrect_predictions": 99,
+                "exact_match_accuracy": 10.81,
+                "expected_abstentions": 3,
+                "correct_abstentions": 0,
+                "abstention_recall_percent": 0.0,
+                "false_abstention_percent": 0.0,
+                "average_inference_seconds": 0.1488
+            },
+            "memory": {
+                "allocated_gib": 1.875,
+                "driver_gib": 2.587
+            }
+        },
+        "v1": {
+            "overall": {
+                "total_examples": 111,
+                "correct_predictions": 44,
+                "incorrect_predictions": 67,
+                "exact_match_accuracy": 39.64,
+                "expected_abstentions": 3,
+                "correct_abstentions": 0,
+                "abstention_recall_percent": 0.0,
+                "false_abstention_percent": 0.0,
+                "average_inference_seconds": 0.1717
+            },
+            "by_dataset": {
+                "abbreviation": {
+                    "total_examples": 100,
+                    "correct_predictions": 41,
+                    "incorrect_predictions": 59,
+                    "exact_match_accuracy": 41.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1735
+                },
+                "context": {
+                    "total_examples": 5,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 2,
+                    "exact_match_accuracy": 60.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1435
+                },
+                "abstain": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 3,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1656
+                }
+            },
+            "by_abbreviation": {
+                "BD": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1413
+                },
+                "BP": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.128
+                },
+                "C/O": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1703
+                },
+                "CAD": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1716
+                },
+                "CBC": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1478
+                },
+                "CKD": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1702
+                },
+                "COPD": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2183
+                },
+                "CP": {
+                    "total_examples": 6,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 5,
+                    "exact_match_accuracy": 16.67,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2227
+                },
+                "CVA": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2283
+                },
+                "DLC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1896
+                },
+                "DM": {
+                    "total_examples": 4,
+                    "correct_predictions": 4,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1696
+                },
+                "DOE": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1782
+                },
+                "ECG": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1919
+                },
+                "ESR": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2317
+                },
+                "F/H": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1917
+                },
+                "GCS": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1759
+                },
+                "H/O": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.126
+                },
+                "HB": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1279
+                },
+                "HR": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.127
+                },
+                "HS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2495
+                },
+                "HTN": {
+                    "total_examples": 4,
+                    "correct_predictions": 4,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1472
+                },
+                "LFT": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1694
+                },
+                "MI": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2102
+                },
+                "MS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": null,
+                    "average_inference_seconds": 0.1273
+                },
+                "N/V": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1281
+                },
+                "O/E": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1722
+                },
+                "OD": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.126
+                },
+                "PMH": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1613
+                },
+                "PRN": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.15
+                },
+                "PSH": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1838
+                },
+                "QID": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1295
+                },
+                "RFT": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.176
+                },
+                "ROS": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1823
+                },
+                "RR": {
+                    "total_examples": 3,
+                    "correct_predictions": 2,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 66.67,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1539
+                },
+                "SOB": {
+                    "total_examples": 4,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 4,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1799
+                },
+                "SOS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1688
+                },
+                "SPO2": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2042
+                },
+                "TDS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1509
+                },
+                "TEMP": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1063
+                },
+                "TLC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1966
+                }
+            },
+            "no_detected_training_overlap": {
+                "total_examples": 111,
+                "correct_predictions": 44,
+                "incorrect_predictions": 67,
+                "exact_match_accuracy": 39.64,
+                "expected_abstentions": 3,
+                "correct_abstentions": 0,
+                "abstention_recall_percent": 0.0,
+                "false_abstention_percent": 0.0,
+                "average_inference_seconds": 0.1717
+            },
+            "memory": {
+                "allocated_gib": 1.877,
+                "driver_gib": 2.587
+            }
+        },
+        "v2": {
+            "overall": {
+                "total_examples": 111,
+                "correct_predictions": 38,
+                "incorrect_predictions": 73,
+                "exact_match_accuracy": 34.23,
+                "expected_abstentions": 3,
+                "correct_abstentions": 0,
+                "abstention_recall_percent": 0.0,
+                "false_abstention_percent": 0.0,
+                "average_inference_seconds": 0.166
+            },
+            "by_dataset": {
+                "abbreviation": {
+                    "total_examples": 100,
+                    "correct_predictions": 35,
+                    "incorrect_predictions": 65,
+                    "exact_match_accuracy": 35.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1671
+                },
+                "context": {
+                    "total_examples": 5,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 2,
+                    "exact_match_accuracy": 60.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.161
+                },
+                "abstain": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 3,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.152
+                }
+            },
+            "by_abbreviation": {
+                "BD": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.162
+                },
+                "BP": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1274
+                },
+                "C/O": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1281
+                },
+                "CAD": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1484
+                },
+                "CBC": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.147
+                },
+                "CKD": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1696
+                },
+                "COPD": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.211
+                },
+                "CP": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2043
+                },
+                "CVA": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1491
+                },
+                "DLC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1982
+                },
+                "DM": {
+                    "total_examples": 4,
+                    "correct_predictions": 4,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1708
+                },
+                "DOE": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1627
+                },
+                "ECG": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1912
+                },
+                "ESR": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.234
+                },
+                "F/H": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1696
+                },
+                "GCS": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.17
+                },
+                "H/O": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1477
+                },
+                "HB": {
+                    "total_examples": 3,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 2,
+                    "exact_match_accuracy": 33.33,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1419
+                },
+                "HR": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1272
+                },
+                "HS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1878
+                },
+                "HTN": {
+                    "total_examples": 4,
+                    "correct_predictions": 4,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1485
+                },
+                "LFT": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.205
+                },
+                "MI": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1694
+                },
+                "MS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": null,
+                    "average_inference_seconds": 0.1283
+                },
+                "N/V": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1476
+                },
+                "O/E": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1479
+                },
+                "OD": {
+                    "total_examples": 6,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 6,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 1,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": 0.0,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1295
+                },
+                "PMH": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1629
+                },
+                "PRN": {
+                    "total_examples": 1,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1281
+                },
+                "PSH": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1558
+                },
+                "QID": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1278
+                },
+                "RFT": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2116
+                },
+                "ROS": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1764
+                },
+                "RR": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1695
+                },
+                "SOB": {
+                    "total_examples": 4,
+                    "correct_predictions": 1,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 25.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1844
+                },
+                "SOS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1275
+                },
+                "SPO2": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1694
+                },
+                "TDS": {
+                    "total_examples": 1,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 1,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.2157
+                },
+                "TEMP": {
+                    "total_examples": 3,
+                    "correct_predictions": 3,
+                    "incorrect_predictions": 0,
+                    "exact_match_accuracy": 100.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1065
+                },
+                "TLC": {
+                    "total_examples": 3,
+                    "correct_predictions": 0,
+                    "incorrect_predictions": 3,
+                    "exact_match_accuracy": 0.0,
+                    "expected_abstentions": 0,
+                    "correct_abstentions": 0,
+                    "abstention_recall_percent": null,
+                    "false_abstention_percent": 0.0,
+                    "average_inference_seconds": 0.1835
+                }
+            },
+            "no_detected_training_overlap": {
+                "total_examples": 111,
+                "correct_predictions": 38,
+                "incorrect_predictions": 73,
+                "exact_match_accuracy": 34.23,
+                "expected_abstentions": 3,
+                "correct_abstentions": 0,
+                "abstention_recall_percent": 0.0,
+                "false_abstention_percent": 0.0,
+                "average_inference_seconds": 0.166
+            },
+            "memory": {
+                "allocated_gib": 1.879,
+                "driver_gib": 2.595
+            }
+        }
+    },
+    "improvement": {
+        "v2_vs_base_percentage_points": 23.42,
+        "v2_vs_v1_percentage_points": -5.41
+    },
+    "runtime_seconds": 56.89,
+    "clinical_review": "pending",
+    "clinical_accuracy_verified": false,
+    "independent_gold_standard": false,
+    "clinical_deployment_ready": false,
+    "evaluation_status": "completed"
+}

@@ -1,0 +1,76 @@
+{
+    "model": "Abbreviation V2 MLX 4-bit",
+    "quantization_bits": 4,
+    "group_size": 64,
+    "quantization_mode": "affine",
+    "device": "Device(gpu, 0)",
+    "overall_metrics": {
+        "total_examples": 701,
+        "correct_predictions": 132,
+        "exact_match_percent": 18.83,
+        "average_inference_seconds": 0.1157,
+        "expected_abstention_examples": 3,
+        "correct_abstentions": 0,
+        "abstention_recall_percent": 0.0,
+        "false_abstention_percent": 0.0
+    },
+    "dataset_metrics": {
+        "MeDAL": {
+            "total_examples": 590,
+            "correct_predictions": 99,
+            "exact_match_percent": 16.78,
+            "average_inference_seconds": 0.1264,
+            "expected_abstention_examples": 0,
+            "correct_abstentions": 0,
+            "abstention_recall_percent": null,
+            "false_abstention_percent": 0.0
+        },
+        "Indian Clinical": {
+            "total_examples": 100,
+            "correct_predictions": 31,
+            "exact_match_percent": 31.0,
+            "average_inference_seconds": 0.0588,
+            "expected_abstention_examples": 0,
+            "correct_abstentions": 0,
+            "abstention_recall_percent": null,
+            "false_abstention_percent": 0.0
+        },
+        "Context": {
+            "total_examples": 5,
+            "correct_predictions": 2,
+            "exact_match_percent": 40.0,
+            "average_inference_seconds": 0.0551,
+            "expected_abstention_examples": 0,
+            "correct_abstentions": 0,
+            "abstention_recall_percent": null,
+            "false_abstention_percent": 0.0
+        },
+        "Abstention": {
+            "total_examples": 6,
+            "correct_predictions": 0,
+            "exact_match_percent": 0.0,
+            "average_inference_seconds": 0.0589,
+            "expected_abstention_examples": 3,
+            "correct_abstentions": 0,
+            "abstention_recall_percent": 0.0,
+            "false_abstention_percent": 0.0
+        },
+        "Indian Combined": {
+            "total_examples": 111,
+            "correct_predictions": 33,
+            "exact_match_percent": 29.73,
+            "average_inference_seconds": 0.0586,
+            "expected_abstention_examples": 3,
+            "correct_abstentions": 0,
+            "abstention_recall_percent": 0.0,
+            "false_abstention_percent": 0.0
+        }
+    },
+    "evaluation_runtime_seconds": 81.19,
+    "mlx_active_memory_gib": 0.2619,
+    "mlx_peak_memory_gib": 0.9904,
+    "evaluation_completed": true,
+    "clinical_validation": "Pending",
+    "clinical_accuracy_verified": false,
+    "approved_for_patient_use": false
+}

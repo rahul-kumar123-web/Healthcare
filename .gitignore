@@ -1,0 +1,91 @@
+
+# Python virtual environments
+venv/
+venv_mlx/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Model directories and weights
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+checkpoint-*/
+
+# Datasets and clinical review files
+datasets/
+*.jsonl
+*.csv
+*.parquet
+
+# Training logs
+logs/
+runs/
+wandb/
+*.log
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Backup files
+*_backup.py
+*_before_*.py
+*.bak
+*.backup
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Application backup directories
+app_backup_*/
+
+# Detailed evaluation outputs
+evaluation/*_results.json
+evaluation/*_test.json
+evaluation/error_analysis.json
+evaluation/baseline_simplification_v2.json
+evaluation/simplification_comparison.json
+evaluation/instruction_v2_semantic_report.json
+evaluation/medal_quality_report.json

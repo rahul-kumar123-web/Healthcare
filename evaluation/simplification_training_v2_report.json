@@ -1,0 +1,36 @@
+{
+    "model": "Qwen2.5-1.5B-Instruct",
+    "training_method": "LoRA",
+    "device": "mps",
+    "precision": "float32",
+    "epochs": 2,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "max_sequence_length": 256,
+    "batch_size": 1,
+    "gradient_accumulation": 8,
+    "learning_rate": 0.0002,
+    "training_examples": 1382,
+    "validation_examples": 192,
+    "training_metrics": {
+        "train_runtime": 2580.2272,
+        "train_samples_per_second": 1.071,
+        "train_steps_per_second": 0.134,
+        "total_flos": 2925443942264832.0,
+        "train_loss": 0.36755175655976885,
+        "epoch": 2.0
+    },
+    "validation_metrics": {
+        "eval_loss": 0.5530955791473389,
+        "eval_runtime": 67.763,
+        "eval_samples_per_second": 2.833,
+        "eval_steps_per_second": 2.833,
+        "epoch": 2.0
+    },
+    "best_checkpoint": "/Users/rahulkumar/Desktop/Healthcare SLM project/models/simplification-lora-v2/checkpoint-173",
+    "best_validation_loss": 0.5530955791473389,
+    "global_steps": 346,
+    "test_dataset_used": false,
+    "clinical_review": "pending",
+    "training_status": "completed"
+}
